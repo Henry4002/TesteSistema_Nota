@@ -1,0 +1,48 @@
+🧪 Plano de Testes — Sistema de Nota
+Descrição:
+Testes realizados para validar o funcionamento de um sistema simples de cálculo de média escolar.
+
+⚠️ Teste 001 — Erro de sintaxe (if sem dois pontos)
+Entrada: Qualquer valor válido
+Resultado esperado:
+O sistema deve executar normalmente e exibir o resultado.
+Resultado obtido:
+❌ O programa apresentou erro de sintaxe devido à ausência de “:” no if e no else, impedindo a execução.
+
+⚠️ Teste 002 — Indentação incorreta
+Entrada: Qualquer valor válido
+Resultado esperado:
+O sistema deve seguir corretamente os blocos de decisão.
+Resultado obtido:
+❌ O programa apresentou erro de indentação, pois os print não estão dentro dos blocos if/elif/else.
+
+⚠️ Teste 003 — Cálculo incorreto da média
+Entrada: 6 e 8
+Resultado esperado:
+Média correta: (6 + 8) / 2 = 7
+Resultado obtido:
+❌ O sistema calculou errado devido à fórmula nota1 + nota2 / 2, resultando em 10 ao invés de 7.
+
+⚠️ Teste 004 — Classificação do aluno
+Entrada: Média 7
+Resultado esperado:
+O aluno deve ser classificado como aprovado.
+Resultado obtido:
+❌ Não foi possível validar corretamente devido aos erros de sintaxe e cálculo incorreto da média.
+
+⚠️ Teste 005 — Validação de entrada inválida
+Entrada: letras (ex: "abc")
+Resultado esperado:
+O sistema deve exibir mensagem de erro sem travar.
+Resultado obtido:
+❌ O programa apresenta erro e encerra, pois não há tratamento para entradas inválidas.
+
+📌 Conclusão
+O sistema apresenta falhas em:
+
+Sintaxe (falta de “:” em estruturas condicionais)
+Indentação dos blocos
+Cálculo incorreto da média
+Tratamento de entradas inválidas
+
+Devido a esses problemas, o sistema não executa corretamente. É necessário corrigir a estrutura do código antes de validar as regras de negócio.
